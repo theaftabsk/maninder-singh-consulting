@@ -1719,3 +1719,61 @@ h1, h2, h3, .hero-title, .section-title, .page-hero-title, .panel-title, .ventur
   .lp-band-items { grid-template-columns: 1fr !important; }
   .lp-hero-media { height: 320px; }
 }
+
+
+/* ==========================================================================
+   ALL-PAGE MOBILE POLISH & OVERFLOW GUARD
+   ========================================================================== */
+html, body, main {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.lp-band-items--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.hero-stats--3 {
+  grid-template-columns: repeat(3, auto);
+}
+
+@media (max-width: 1080px) {
+  .lp-band-items--3 {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .lp-band-items--3 .lp-band-item {
+    border-left: none;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .lp-band-items--3 .lp-band-item:first-child {
+    border-top: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-mobile .nav-link,
+  .btn {
+    min-height: 44px;
+  }
+  .hero-stats--3 {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .hero-stats--3 .hero-stat {
+    padding: 12px 0 0;
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  .hero-stats--3 .hero-stat:first-child {
+    padding-top: 0;
+    border-top: none;
+  }
+  .lp-eco-node {
+    padding: 20px 16px;
+  }
+  .lp-eco-arrow {
+    padding: 2px 0;
+  }
+}
