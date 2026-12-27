@@ -1599,3 +1599,114 @@ h1, h2, h3, .hero-title, .section-title, .page-hero-title, .panel-title, .ventur
   .lp-svc { grid-template-columns: 1fr; }
   .lp-photo img { height: 420px; }
 }
+
+
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVE FIXES (all pages)
+   ========================================================================== */
+@media (max-width: 1080px) {
+  /* Stack the home hero on tablets so text never sits on the photo */
+  .lp-hero { display: flex; flex-direction: column-reverse; }
+  .lp-hero-media { position: relative; width: 100%; height: 460px; }
+  .lp-hero-media img { object-position: 68% 15%; }
+  .lp-hero-media::before { background: linear-gradient(0deg, #0B0B0D 0%, rgba(11,11,13,0.2) 45%, rgba(11,11,13,0) 70%); }
+  .lp-hero-content { max-width: 100%; padding: 8px 0 48px; }
+
+  /* Mobile menu: scrollable if long */
+  .nav-mobile { max-height: calc(100vh - var(--header-height)); overflow-y: auto; }
+  .nav-mobile .nav-num { display: none; }
+
+  .lp-section { padding: 44px 0; }
+  .lp-band { padding: 40px 0; }
+  .lp-band-title { padding-bottom: 8px; }
+  .lp-split { gap: 24px; }
+  .lp-intro { gap: 0; margin-bottom: 28px; }
+  .lp-page-hero { padding: 64px 0 56px; }
+  .lp-page-hero-media::before { background: linear-gradient(90deg, rgba(11,11,13,0.92) 0%, rgba(11,11,13,0.75) 100%); }
+}
+
+@media (max-width: 720px) {
+  :root { --header-height: 64px; }
+  .container { padding: 0 18px; }
+
+  /* Header */
+  .brand::before { font-size: 1.7rem; }
+  .brand-name { font-size: 0.85rem; }
+  .brand-sub { font-size: 0.62rem; }
+  .nav-toggle { width: 40px; height: 40px; }
+
+  /* Hero */
+  .lp-hero-media { height: 360px; }
+  .lp-hero-title { font-size: 2.15rem; margin-bottom: 16px; }
+  .lp-hero-sub { font-size: 1rem; margin-bottom: 22px; }
+  .lp-tags { font-size: 0.7rem; gap: 6px; padding: 5px 10px; }
+  .hero-actions { flex-direction: column; align-items: stretch; width: 100%; }
+  .hero-actions .btn { width: 100%; white-space: normal; text-align: center; }
+  .hero-stats { grid-template-columns: 1fr 1fr; gap: 18px 0; margin-top: 30px !important; }
+  .hero-stat { padding: 0 14px; }
+  .hero-stat:nth-child(odd) { padding-left: 0; border-left: none; }
+  .hero-stat strong { font-size: 1.45rem; }
+
+  /* Inner page hero */
+  .lp-page-hero { padding: 48px 0 44px; }
+  .lp-page-title { font-size: 1.9rem; }
+  .lp-page-lead { font-size: 0.96rem; }
+  .lp-crumb { font-size: 0.72rem; }
+
+  /* Headings & text */
+  .lp-h2 { font-size: 1.45rem; }
+  .lp-intro .lp-big { font-size: 1.35rem; }
+  .lp-section { padding: 38px 0; }
+  .lp-head { margin-bottom: 22px; }
+
+  /* Cards */
+  .lp-card { padding: 20px 18px; }
+  .lp-card h3 { font-size: 1.05rem; }
+  .lp-band-items { grid-template-columns: 1fr 1fr !important; gap: 4px 0; }
+  .lp-band-item { padding: 12px 12px 12px 0 !important; border-left: none !important; }
+  .lp-band-item .ic { width: 26px; height: 26px; margin-bottom: 8px; }
+  .lp-band-item p { font-size: 0.86rem; }
+
+  /* Steps */
+  .lp-steps { gap: 20px; }
+  .lp-step { display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; }
+  .lp-step .process-badge { grid-row: 1 / 3; margin-bottom: 0; }
+
+  /* Services rows */
+  .lp-svc { padding: 22px 18px; gap: 14px; }
+  .lp-svc-ic { width: 50px; height: 50px; }
+  .lp-svc h2 { font-size: 1.15rem; }
+  .lp-svc-actions .btn { flex: 1 1 auto; }
+
+  /* Quote, photo, chips */
+  .lp-quote { padding: 26px 22px; font-size: 1.15rem; }
+  .lp-photo img { height: 380px; }
+  .lp-chip { padding: 14px; font-size: 0.88rem; }
+
+  /* Ventures & panels */
+  .lp-venture .btn-dark { width: 100%; }
+
+  /* CTA */
+  .lp-cta-img { min-height: 160px; }
+  .lp-cta-body { padding: 28px 18px 34px; }
+  .lp-cta-body .btn { width: 100%; }
+
+  /* Contact form: 16px inputs prevent iOS zoom */
+  .form-card { padding: 22px 18px; }
+  .form-control { font-size: 16px; }
+  .form-actions { flex-direction: column; }
+  .form-actions .btn { width: 100%; }
+  .lp-side { padding: 24px 20px; }
+
+  /* Footer */
+  .site-footer { padding: 40px 0 20px; }
+  .footer-grid { gap: 28px; padding-bottom: 28px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+
+@media (max-width: 400px) {
+  .lp-hero-title { font-size: 1.9rem; }
+  .lp-page-title { font-size: 1.7rem; }
+  .lp-band-items { grid-template-columns: 1fr !important; }
+  .lp-hero-media { height: 320px; }
+}
